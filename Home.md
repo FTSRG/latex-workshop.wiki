@@ -12,8 +12,14 @@ Hello world
 * LaTeX Hello World
   * csomagok (CTAN) -- dokumentáció
   * preambulum
-  * whitespace-ek nem számítanak
+  * whitespace-ek
+  * felsorolás
 * Irodalomhivatkozások hozzáadása
+
+"Toolchain"
+* Unix filozófia: https://en.wikipedia.org/wiki/Unix_philosophy
+* LaTeX = toolchain
+* pdflatex/xelatex, bibtex
 
 Bib források
 * Google Scholar
@@ -24,10 +30,6 @@ Bib források
 Biztonsági mentés:
 * Felhőalapú szolgáltatás: Dropbox, Google Drive, OneDrive
 * Verziókezelő rendszer: SVN, Git (GitHub)
-
-"Toolchain"
-* LaTeX = toolchain
-* pdflatex, bibtex
 
 Szerkesztőprogram
 * TeXstudio
