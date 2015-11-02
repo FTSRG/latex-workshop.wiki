@@ -13,7 +13,12 @@ Hello world
   * preambulum
   * whitespace-ek nem számítanak
 * Irodalomhivatkozások hozzáadása
+
+Bib források
+* Google Scholar
 * DBLP
+* ResearchGate
+* ORCID
 
 Biztonsági mentés:
 * Felhőalapú szolgáltatás: Dropbox, Google Drive, OneDrive
