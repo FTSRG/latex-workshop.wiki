@@ -1,4 +1,5 @@
 Motiváció
+* [[pbl]]
 * WYSIWYG: http://www.zinktypografie.nl/latex.php?lang=en
 * LaTeX: https://www.bmeme.hu/post/5451/latexben-irom-a-szakdolgozatomat
 
