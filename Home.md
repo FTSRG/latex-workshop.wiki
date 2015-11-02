@@ -66,3 +66,9 @@ Magyar dokumentumok írása
 Haladó problémák
 * sablon készítése
 * parancsok felüldefiniálása
+
+További tanuláshoz források:
+* https://en.wikibooks.org/wiki/LaTeX
+* Jeney Gábor anyagai
+  * Fóliák: http://mcl.hu/~jeneyg/foliak.pdf
+  * Hogyan néz ki egy igényes dokumentum? http://www.mcl.hu/~jeneyg/kinezet.pdf
